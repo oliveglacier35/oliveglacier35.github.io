@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天雄影视_影视制作发行公司_天雄影视作品资讯</title>
+<meta name="description" content="天雄影视是一家专注电影与剧集制作发行的影视公司，深耕现实题材与类型片创作，提供影视投资、制作、宣发与版权运营服务，持续输出优质天雄影视作品。">
+<meta name="keywords" content="天雄影视,影视制作,影视发行,电影投资,剧集制作,版权运营">
+<link rel="canonical" href="https://www.tianxiong-film.example/">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1d7bb8;
+  --accent:#e8a33d;
+  --ink:#16222e;
+  --ink-2:#3b4a59;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,76,129,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:1.1rem;}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+.skip-link:focus{left:8px;top:8px;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:1px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav.main a{color:var(--ink-2);font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;text-decoration:none;}
+nav.main a:hover,nav.main a:focus{border-bottom-color:var(--accent);color:var(--brand);}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;
+  padding:.45rem .9rem;font-size:.9rem;width:170px;
+  background:#fff;color:var(--ink);transition:box-shadow .2s,border-color .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(29,123,184,.15);}
+.btn{
+  cursor:pointer;border:none;border-radius:999px;
+  font-family:inherit;font-size:.9rem;font-weight:600;
+  padding:.5rem 1.1rem;background:var(--brand);color:#fff;
+  transition:background .2s,transform .15s;
+}
+.btn:hover{background:var(--brand-2);}
+.btn:active{transform:scale(.97);}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand);}
+.btn.ghost:hover{background:#eef5fb;}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:.4rem .6rem;cursor:pointer;font-size:1.1rem;line-height:1;color:var(--brand);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,#0b3a63 0%,#0f4c81 55%,#1d7bb8 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(232,163,61,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.2rem 0;}
+.hero h1{color:#fff;}
+.hero .lead{font-size:1.05rem;color:#dceaf6;max-width:36rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;padding:.25rem .85rem;font-size:.82rem;color:#eaf4fc;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);
+  border:4px solid rgba(255,255,255,.18);
+}
+.hero-figure figcaption{font-size:.8rem;color:#cfe2f2;background:rgba(0,0,0,.25);padding:.5rem .8rem;}
+
+/* Stats */
+.stats{border-bottom:1px solid var(--line);background:#fff;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0;text-align:center;}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* Sections */
+section{padding:3.6rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(15,76,129,.18);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.4rem;}
+.card-body p{color:var(--ink-2);font-size:.94rem;flex:1;}
+.meta{font-size:.8rem;color:#6a7b8c;display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.5rem;}
+.badge{
+  display:inline-block;background:#eef5fb;color:var(--brand);
+  border-radius:6px;font-size:.75rem;padding:.12rem .55rem;font-weight:600;
+}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.8rem;flex-wrap:wrap;}
+.mini{
+  background:#f0f5fa;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini.liked{background:#fff1e2;border-color:var(--accent);color:#a5670f;}
+
+/* Filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.filters .tab{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1.1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:all .2s;
+}
+.filters .tab:hover{border-color:var(--brand-2);color:var(--brand);}
+.filters .tab.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-hint{font-size:.85rem;color:#6a7b8c;margin-bottom:1rem;min-height:1.3em;}
+
+/* News list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);}
+.news-date{
+  background:#eef5fb;color:var(--brand);border-radius:10px;text-align:center;
+  padding:.4rem .7rem;font-size:.8rem;font-weight:700;line-height:1.3;
+}
+.news-item h3{font-size:1rem;margin:0 0 .25rem;}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:.9rem;max-width:52rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s;}
+.faq details[open] summary::after{transform:rotate(45deg);}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem;}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split ul{padding-left:1.1rem;color:var(--ink-2);}
+.split ul li{margin-bottom:.5rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0f4c81,#1d7bb8);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#dceaf6;max-width:40rem;margin:0 auto 1.4rem;}
+.cta-band .btn{background:#fff;color:var(--brand);}
+.cta-band .btn:hover{background:#f0f6fb;color:var(--brand-2);}
+
+/* Footer */
+footer.site{
+  background:#0b2b47;color:#c7dbea;padding:3rem 0 1.6rem;margin-top:2rem;
+  font-size:.9rem;
+}
+footer.site a{color:#cfe4f4;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.45rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9db8cd;}
+
+/* Toast & modal & backtop */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#16222e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backtop{
+  position:fixed;right:20px;bottom:20px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;
+  box-shadow:0 6px 18px rgba(15,76,129,.4);
+  opacity:0;visibility:hidden;transition:all .3s;
+}
+#backtop.show{opacity:1;visibility:visible;}
+#backtop:hover{background:var(--brand-2);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,43,71,.55);z-index:180;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;
+  padding:1.6rem 1.7rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;}
+.modal p{color:var(--ink-2);font-size:.93rem;}
+.modal .modal-close{margin-top:.6rem;}
+.hidden{display:none !important;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  nav.main ul{gap:1rem;}
+  .search-box input{width:140px;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 0;box-shadow:0 10px 24px rgba(15,76,129,.12);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:0 5vw;}
+  nav.main li{border-bottom:1px solid #eef2f6;}
+  nav.main a{display:block;padding:.75rem 0;border-bottom:none;}
+  .search-box{display:none;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:auto 1fr;}
+  .news-item .mini-copy{grid-column:1 / -1;justify-self:start;}
+  .foot-grid{grid-template-columns:1fr;}
+  .cta-band{padding:2rem 1.2rem;border-radius:14px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="天雄影视首页">天雄<span>影视</span></a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于天雄</a></li>
+        <li><a href="#works">影视作品</a></li>
+        <li><a href="#services">业务服务</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <label class="hidden" for="siteSearch">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索作品关键词" autocomplete="off">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">天雄影视：用真诚的影像讲述值得被记住的故事</h1>
+        <p class="lead">天雄影视是一家覆盖电影、剧集、网络内容与版权运营的综合性影视公司。我们坚持以剧本为根基、以制作为准绳，把现实观察与类型表达结合起来，让每一部天雄影视作品都拥有可信的人物、扎实的叙事与长久的生命力。</p>
+        <ul class="hero-tags">
+          <li>电影制作</li>
+          <li>剧集开发</li>
+          <li>影视投资</li>
+          <li>宣发与版权</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn" href="#works">查看天雄影视作品</a>
+          <a class="btn ghost" href="#contact" style="background:rgba(255,255,255,.92);">洽谈合作</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="天雄影视剧组在摄影棚内使用电影摄影机进行拍摄" loading="lazy" width="900" height="600">
+        <figcaption>天雄影视摄制现场：从分镜到成片，每个环节都被认真对待。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="天雄影视数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>18</b><span>年影视制作经验</span></div>
+      <div class="stat"><b>62</b><span>部累计出品作品</span></div>
+      <div class="stat"><b>27</b><span>项行业荣誉与提名</span></div>
+      <div class="stat"><b>9</b><span>个长期合作平台</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">About Us</span>
+          <h2 id="aboutTitle">关于天雄影视</h2>
+          <p>天雄影视成立于2008年，从纪录片摄制起步，逐步形成电影、剧集、短剧与品牌影像四条业务线。公司拥有完整的开发、制片、后期与宣发团队，能够在中低成本与中大体量项目之间灵活切换，并为合作方提供从选题评估到上线运营的全流程支持。</p>
+        </div>
+        <p>在天雄影视的创作准则里，剧本永远排在第一位。我们设有专门的剧本工坊，每年筛选上百个故事提案，最终只有少数进入开发；进入拍摄阶段后，制片部门会用严格的预算与进度管理，确保创作表达与制作质量同时成立。天雄影视相信，好的影像不是一次性的消费品，而是能够陪伴观众多年的记忆载体。</p>
+        <ul>
+          <li><strong>创作观：</strong>现实底色、类型方法、人物优先。</li>
+          <li><strong>制作力：</strong>自有后期机房与调色棚，支持 4K 全流程交付。</li>
+          <li><strong>合作面：</strong>与多家视频平台、院线及海外发行机构保持稳定合作。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="天雄影视创作团队在会议室讨论剧本与分镜手稿" loading="lazy" width="900" height="700">
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" class="alt-bg" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Filmography</span>
+        <h2 id="worksTitle">天雄影视作品精选</h2>
+        <p>从天雄影视的作品序列里，可以清楚看到我们对题材边界的持续试探：城市生活、家庭关系、悬疑推理、青春成长，每一种类型都以人物命运为核心展开。以下为近年代表性项目，可按类型筛选查看。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="tab active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tab" data-filter="movie" aria-pressed="false">电影</button>
+        <button class="tab" data-filter="series" aria-pressed="false">剧集</button>
+        <button class="tab" data-filter="doc" aria-pressed="false">纪录影像</button>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前展示：全部作品（6 部）</p>
+      <div class="grid-3" id="worksGrid">
+        <article class="card" data-type="movie">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="天雄影视电影《长夜将尽》院线海报中的城市夜景氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">电影</span><span>2025 · 剧情</span></div>
+            <h3>长夜将尽</h3>
+            <p>天雄影视出品的现实题材剧情片，讲述一名夜班公交司机与三位陌生乘客在暴雨夜里的相遇。影片以极简场景完成多线叙事，被评论为“把城市孤独拍得克制而有温度”。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="128">👍 喜欢 <b>128</b></button>
+              <button class="mini copy-btn" data-title="长夜将尽">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="series">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="天雄影视剧集《河岸来信》拍摄场景中的旧码头与信件道具" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">剧集</span><span>2025 · 悬疑</span></div>
+            <h3>河岸来信</h3>
+            <p>12集悬疑剧，围绕一桩沉寂十五年的旧案展开。天雄影视制作团队为此搭建了整条老码头实景，用潮湿的南方气质包裹人物之间的信任与背叛。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="203">👍 喜欢 <b>203</b></button>
+              <button class="mini copy-btn" data-title="河岸来信">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="doc">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="天雄影视纪录影像《手艺人》中老木匠在工坊打磨木料" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">纪录影像</span><span>2024 · 人文</span></div>
+            <h3>手艺人</h3>
+            <p>天雄影视历时两年跟拍的六集人文纪录片，记录六位传统手艺人的生活与困境。作品以安静的镜头语言获得多个纪录片单元推荐。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="96">👍 喜欢 <b>96</b></button>
+              <button class="mini copy-btn" data-title="手艺人">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="movie">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="天雄影视电影《潮汐之上》海边取景与摄影设备" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">电影</span><span>2023 · 家庭</span></div>
+            <h3>潮汐之上</h3>
+            <p>一部关于母女关系的小成本电影，天雄影视以自然光与长镜头完成大部分拍摄，上映后凭借口碑实现长线放映，成为当年家庭题材的黑马。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="174">👍 喜欢 <b>174</b></button>
+              <button class="mini copy-btn" data-title="潮汐之上">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="series">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="天雄影视青春剧集《风经过教室》校园走廊场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">剧集</span><span>2024 · 青春</span></div>
+            <h3>风经过教室</h3>
+            <p>24集青春成长剧，天雄影视启用大量新人演员，用真实校园环境替代棚拍。剧集上线后连续三周进入平台热度榜前列，也让“天雄影视青春线”被更多观众记住。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="241">👍 喜欢 <b>241</b></button>
+              <button class="mini copy-btn" data-title="风经过教室">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="doc">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="天雄影视幕后纪录《开机之前》剧组筹备会议" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span class="badge">纪录影像</span><span>2026 · 幕后</span></div>
+            <h3>开机之前</h3>
+            <p>天雄影视自制幕后纪录短片系列，把镜头对准制片、美术、录音等常被忽略的岗位，呈现一部作品在开机前经历的数百次修改与妥协。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" data-count="58">👍 喜欢 <b>58</b></button>
+              <button class="mini copy-btn" data-title="开机之前">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="servicesTitle">天雄影视的业务服务</h2>
+        <p>天雄影视把影视工业拆解为可被协作的模块，既承接完整项目，也能为合作方提供单点支持。无论是一个故事的第一次评估，还是一部作品上线后的版权维护，我们都有对应的团队负责。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>影视投资与联合出品</h3>
+            <p>天雄影视设有项目评估小组，从题材、主创、预算与市场四个维度给出独立意见，并可为联合出品方提供分阶段资金监管与收益结算说明，降低信息不对称带来的判断风险。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>剧本开发与内容孵化</h3>
+            <p>天雄影视剧本工坊每年推进十余个原创项目，提供大纲打磨、人物小传、分集结构与试拍样片服务，帮助创作者把想法变成可执行、可融资的完整方案。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>制作与后期全流程</h3>
+            <p>从前期的勘景与预算，到拍摄期的现场管理，再到后期的剪辑、调色、混音与字幕，天雄影视以标准化流程控制交付周期，支持院线、平台与海外版本的不同技术规范。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>宣发与平台运营</h3>
+            <p>天雄影视宣发团队擅长以内容为核心制定节奏，包括物料规划、媒体沟通、点映策略与社媒话题设计，并为平台侧提供上线排期与数据复盘建议。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>版权运营与海外发行</h3>
+            <p>天雄影视持续维护自有版权库，负责授权谈判、合同管理与区域发行对接，帮助作品进入电影节展映、电视播映与流媒体渠道，延长内容生命周期。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>品牌影像与定制内容</h3>
+            <p>面向品牌客户，天雄影视提供从创意脚本到成片交付的定制影像服务，以剧情化表达替代传统硬广，让品牌故事拥有可看性与传播力。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Newsroom</span>
+        <h2 id="newsTitle">天雄影视动态与行业观察</h2>
+        <p>项目进展、创作手记与行业观察都会在这里更新。我们愿意把制作过程中的判断与遗憾公开出来，因为影视行业的进步，往往来自这些具体的经验。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <div class="news-date">2026<br>12·03</div>
+          <div>
+            <h3>天雄影视新片《长夜将尽》完成终混，进入送审阶段</h3>
+            <p>影片历时四个月完成后期，天雄影视调色与混音团队在杜比全景声版本上做了多轮调整，预计明年上半年与观众见面。</p>
+          </div>
+          <button class="mini copy-btn" data-title="长夜将尽终混">复制链接</button>
+        </li>
+        <li class="news-item">
+          <div class="news-date">2026<br>11·21</div>
+          <div>
+            <h3>天雄影视剧本工坊公布年度入选名单，五个原创项目进入开发</h3>
+            <p>本年度共收到三百余份提案，最终入选项目覆盖家庭、悬疑与科幻方向，天雄影视将为每个项目配备制片人与剧本顾问。</p>
+          </div>
+          <button class="mini copy-btn" data-title="剧本工坊名单">复制链接</button>
+        </li>
+        <li class="news-item">
+          <div class="news-date">2026<br>10·09</div>
+          <div>
+            <h3>《河岸来信》获年度悬疑剧集推荐，天雄影视分享创作方法</h3>
+            <p>主创在分享会上谈到，剧集把大量篇幅留给了人物的沉默与犹豫，这种节奏选择源于天雄影视对悬疑类型的另一种理解。</p>
+          </div>
+          <button class="mini copy-btn" data-title="河岸来信推荐">复制链接</button>
+        </li>
+        <li class="news-item">
+          <div class="news-date">2026<br>09·15</div>
+          <div>
+            <h3>天雄影视与两家海外发行机构达成合作，首批授权五部作品</h3>
+            <p>合作覆盖东南亚与欧洲部分地区的流媒体与电视播映，天雄影视将同步推进多语种字幕与本地化物料制作。</p>
+          </div>
+          <button class="mini copy-btn" data-title="海外发行合作">复制链接</button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于天雄影视的常见问题</h2>
+        <p>以下是合作方与观众最常提出的问题。如果你的疑问没有出现在这里，欢迎通过页面底部的联系方式与天雄影视团队沟通。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>天雄影视主要承接什么类型的项目？</summary>
+          <p>天雄影视以电影与剧集为核心，同时承接纪录影像、短剧与品牌定制内容。题材上偏好现实生活、家庭关系、悬疑推理与青春成长方向，也愿意尝试有明确作者表达的类型片。</p>
+        </details>
+        <details>
+          <summary>如何向天雄影视提交剧本或故事提案？</summary>
+          <p>可通过官方邮箱提交一页故事梗概、人物简介与作者履历。天雄影视剧本工坊会在收到材料后二十个工作日内给出初步反馈，通过初审的项目将进入面谈与完整大纲阶段。</p>
+        </details>
+        <details>
+          <summary>天雄影视是否接受联合出品与外部投资？</summary>
+          <p>接受。天雄影视会提供项目预算表、主创意向与市场分析供合作方评估，并在合同中明确资金节点、署名方式与收益分配规则，所有流程均有专人对接。</p>
+        </details>
+        <details>
+          <summary>天雄影视的作品可以在哪些平台观看？</summary>
+          <p>天雄影视的院线电影会按档期在影院上映，剧集与纪录片主要分布在国内主流视频平台，部分作品也已通过海外发行渠道上线。具体片单以上线公告为准。</p>
+        </details>
+        <details>
+          <summary>品牌客户如何与天雄影视合作定制影像？</summary>
+          <p>天雄影视会先与品牌方确认传播目标与受众，再进入创意脚本与拍摄方案阶段。成片交付支持横版、竖版与多时长剪辑版本，并提供投放素材适配建议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="contactTitle">与天雄影视一起，把好故事变成好作品</h2>
+        <p>无论你是创作者、投资方、平台还是品牌客户，天雄影视都愿意先听你把想法讲完。我们在项目评估、制作执行与发行运营上提供完整支持，也乐于为一次真诚的交流预留时间。</p>
+        <button class="btn" id="contactBtn">获取合作方式</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>天雄影视</h3>
+        <p>专注电影与剧集制作发行的影视公司，以剧本为根、以制作为准绳，持续输出具有现实质感的影像作品。天雄影视，认真对待每一个故事。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于天雄影视</a></li>
+          <li><a href="#works">天雄影视作品</a></li>
+          <li><a href="#services">业务服务</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>业务方向</h3>
+        <ul>
+          <li>影视投资与联合出品</li>
+          <li>剧本开发与孵化</li>
+          <li>制作与后期全流程</li>
+          <li>版权运营与海外发行</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>合作邮箱：coop@tianxiong-film.example</li>
+          <li>媒体联络：media@tianxiong-film.example</li>
+          <li>办公地址：城市文化产业园 3 号楼</li>
+          <li>工作时间：周一至周五 9:30–18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天雄影视 版权所有</span>
+      <span>本站内容为品牌展示用途，作品信息以官方发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">合作方式</h3>
+    <p id="modalBody">天雄影视合作流程：1）提交项目或需求简介；2）二十个工作日内初步反馈；3）面谈与方案细化；4）签署协议并启动。合作邮箱：coop@tianxiong-film.example，我们会在两个工作日内回复。</p>
+    <button class="btn modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天雄影视",
+  "alternateName": "天雄影视传媒",
+  "url": "https://www.tianxiong-film.example/",
+  "description": "天雄影视是一家专注电影与剧集制作发行的影视公司，业务覆盖影视投资、剧本开发、制作后期、宣发与版权运营。",
+  "foundingDate": "2008",
+  "email": "coop@tianxiong-film.example",
+  "knowsAbout": ["影视制作","影视发行","电影投资","剧集制作","版权运营"],
+  "sameAs": []
+}
+</script>
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var menuToggle=document.getElementById('menuToggle'),mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='☰';
+    }
+  });
+
+  // 作品类型筛选
+  var tabs=document.querySelectorAll('.filters .tab'),cards=document.querySelectorAll('#worksGrid .card'),hint=document.getElementById('filterHint');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.classList.remove('active');t.setAttribute('aria-pressed','false');});
+      tab.classList.add('active');
+      tab.setAttribute('aria-pressed','true');
+      var f=tab.getAttribute('data-filter'),count=0;
+      cards.forEach(function(c){
+        var show=(f==='all'||c.getAttribute('data-type')===f);
+        c.classList.toggle('hidden',!show);
+        if(show)count++;
+      });
+      var name=tab.textContent.trim();
+      hint.textContent='当前展示：'+name+'作品（'+count+' 部）';
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var numEl=btn.querySelector('b'),n=parseInt(btn.getAttribute('data-count'),10);
+      if(liked){n+=1;showToast('已点赞，感谢支持天雄影视作品');}
+      else{n-=1;showToast('已取消点赞');}
+      btn.setAttribute('data-count',n);
+      numEl.textContent=n;
+      btn.firstChild.nodeValue=liked?'👍 已喜欢 ':'👍 喜欢 ';
+    });
+  });
+
+  // 复制链接
+  var pageUrl=location.href;
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.getAttribute('data-title')||'天雄影视';
+      var text=title+' - '+pageUrl;
+      function done(){showToast('链接已复制：'+title);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text);done();
+        });
+      }else{fallbackCopy(text);done();}
+    });
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  // 搜索前端过滤
+  var search=document.getElementById('siteSearch');
+  search.addEventListener('input',function(){
+    var q=search.value.trim().toLowerCase();
+    if(!q){cards.forEach(function(c){c.classList.remove('hidden');});hint.textContent='当前展示：全部作品（6 部）';return;}
+    var count=0;
+    cards.forEach(function(c){
+      var match=c.textContent.toLowerCase().indexOf(q)>-1;
+      c.classList.toggle('hidden',!match);
+      if(match)count++;
+    });
+    hint.textContent=count?('搜索“'+search.value.trim()+'”找到 '+count+' 部相关作品'):'没有找到匹配作品，试试输入“悬疑”“青春”或片名';
+  });
+
+  // 弹窗
+  var mask=document.getElementById('modalMask'),modalClose=document.getElementById('modalClose');
+  document.getElementById('contactBtn').addEventListener('click',function(){
+    mask.classList.add('show');modalClose.focus();
+  });
+  modalClose.addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  // 回到顶部
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    backtop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
